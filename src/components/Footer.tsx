@@ -65,7 +65,7 @@ const Footer: React.FC = () => {
               <li>
                 <button className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
                   <Mail className="w-3.5 h-3.5" />
-                  support@scanflow.io
+                  alphatowestphalen.pro@gmail.com
                 </button>
               </li>
               <li>
